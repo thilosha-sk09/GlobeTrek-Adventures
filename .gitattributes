@@ -1,4 +1,1 @@
-*.sql linguist-detectable=true
-*.sql linguist-language=SQL
-*.sql linguist-vendored=false
-*.sql linguist-generated=false
+database/globetrek_db.sql linguist-detectable=true linguist-language=SQL -linguist-generated -linguist-vendored -linguist-documentation
